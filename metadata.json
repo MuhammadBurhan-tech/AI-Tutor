@@ -1,0 +1,7 @@
+{
+  "name": "Smart Tutor",
+  "description": "An application that helps students learn faster by turning any study material into clear, understandable content using Gemini. Features include content summarization, flashcard generation, practice questions, a multimodal chat tutor, progress tracking, and a study planner.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
